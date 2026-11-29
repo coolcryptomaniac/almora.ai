@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-22T14:48:50Z",
+  "generated_at": "2026-11-29T15:48:17Z",
   "mode": "weekly",
   "summary": "Automated source scan completed without an LLM synthesis layer; headlines are source-derived and implications are conservative program heuristics.",
   "signals": [
     {
       "category": "PHYSICAL AI",
-      "headline": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "headline": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
       "impact": "Re-test which cabin manipulation tasks can move from teleoperation to autonomous execution."
     },
     {
       "category": "RESEARCH",
-      "headline": "PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation",
+      "headline": "Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs",
       "impact": "Track advances that improve robot planning, manipulation and evaluation rather than benchmark novelty alone."
     },
     {
