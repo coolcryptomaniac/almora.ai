@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-11-30T08:59:59.860961+00:00",
+  "mode": "weekly",
+  "summary": "19–30 November review: new manipulation research, operational autonomy limits and modular-component funding merit evaluation. Current GPU/edge and US hiring benchmarks are snapshots, not verified price changes. No evidence justifies advancing AETHERHOME phase or revising program cost bands.",
+  "signals": [
+    {
+      "category": "MANIPULATION",
+      "headline": "Cairn steers a frozen VLA through changed layouts",
+      "impact": "Evidence: The 25 November preprint reports 95.1% versus 24.5% success in 1,941 held-out modified LIBERO scenes, but only 38.0% versus 27.3% overall on LIBERO-PRO. It also reports a real Franka demonstration. These are author results, not independent replication. Implication (inference): Evaluate object-aware steering on constrained cabin retrieval before considering retraining; retain human fallback and report full-task failures, not only selected episodes.",
+      "source_urls": [
+        "https://arxiv.org/html/2611.34914v1"
+      ],
+      "event_date": "2026-11-25"
+    },
+    {
+      "category": "AUTONOMY OPERATIONS",
+      "headline": "Weather suspension is part of real deployment",
+      "impact": "Evidence: Waymo announced a Bay Area service pause on 22 November, effective 23 November at 04:00 PT; its update says gradual service resumption began 25 November at 17:00 PT. Implication (inference): Specify service-unavailable states, passenger communication and alternative transport before premium vehicle pilots; do not equate driverless service with all-weather availability.",
+      "source_urls": [
+        "https://waymo.com/blog/shorts/sfbasevereweather/"
+      ],
+      "event_date": "2026-11-23 / 2026-11-25"
+    },
+    {
+      "category": "SAFETY",
+      "headline": "Recall evidence highlights lane closures and manual traffic control",
+      "impact": "Evidence: 26E086 report submitted 19 November lists 4,488 ADS units, closed-freeway-lane risks and interim operating restrictions applied 11 November; final remedy was still under development in that report. NHTSA acknowledgement dated 23 November for 26E087 covers failure to remain stopped for police gestures; it says affected vehicles were repaired by 6 November. Dates describe different stages, not two new incidents this week. Implication (inference): Vehicle integration needs explicit exception handling and traceable regression tests. These US recalls do not establish Indian approval requirements or certify an AETHERHOME stack.",
+      "source_urls": [
+        "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E086-1357.pdf",
+        "https://static.nhtsa.gov/odi/rcl/2026/RCAK-26E087-9613.pdf"
+      ],
+      "event_date": "2026-11-19 report / 2026-11-23 acknowledgement"
+    },
+    {
+      "category": "FUNDING / MANUFACTURING",
+      "headline": "coprod announces $6M for compatible robotic components",
+      "impact": "Evidence: On 23 November coprod announced a $6M pre-seed led by Founderful and PROTOTYPE. Initial market launch is planned for early 2027, with the complete qualified/certified line targeted by end-2027. Shenzhen/Texas scale production is a plan, not demonstrated output. Implication (inference): Track modular components as a build-versus-buy option, but require availability, datasheets and integration evidence. Do not adopt the company’s iteration-cost marketing as an AETHERHOME quote.",
+      "source_urls": [
+        "https://coprod.co/blog/pre-seed-round"
+      ],
+      "event_date": "2026-11-23"
+    },
+    {
+      "category": "GPU ECONOMICS",
+      "headline": "Use instance-level budgets, not headline GPU prices",
+      "impact": "Evidence: Lambda currently lists single-GPU H100 PCIe at USD3.79/GPU-hour and H100 SXM at USD4.89; applicable taxes extra. Publication and price-effective dates are unspecified. No comparable dated change was established. Implication (inference): A hypothetical 10-hour single H100 PCIe run is USD37.90 before tax and other applicable costs. Set an experiment cap and measure task-level benefit; no compute was purchased.",
+      "source_urls": [
+        "https://lambda.com/instances"
+      ],
+      "event_date": "Observed 2026-11-30; effective date unspecified"
+    },
+    {
+      "category": "EDGE / HARDWARE",
+      "headline": "Development kits are not production modules",
+      "impact": "Evidence: NVIDIA FAQ lists Thor developer kit USD5,499, T5000 module USD4,999 at 1,000+ units and Orin Nano Super developer kit USD399. It explicitly distinguishes development-only kits from production modules. Prices are current observations with unspecified effective dates. Implication (inference): Separate bench-prototype cost from deployed hardware, carrier boards, thermals and certification; obtain India landed quotes before budgeting. No verified component price shift or bill-of-materials reduction.",
+      "source_urls": [
+        "https://developer.nvidia.com/embedded/faq"
+      ],
+      "event_date": "Observed 2026-11-30; effective date unspecified"
+    },
+    {
+      "category": "TALENT",
+      "headline": "Whole-body controls hiring remains specialised",
+      "impact": "Evidence: Figure advertises a San Jose whole-body-control RL engineer role at USD150,000–350,000 annual US base salary, with sim-to-real and robustness responsibilities. Posting/effective date unspecified; an asking range, not realised pay or an India benchmark. Implication (inference): Scope contracted expertise around a bounded benchmark before planning a full robotics team; do not translate this range into local compensation assumptions.",
+      "source_urls": [
+        "https://job-boards.greenhouse.io/figureai/jobs/4671442006"
+      ],
+      "event_date": "Observed 2026-11-30; posting date unspecified"
+    }
+  ],
+  "cost_watch": {
+    "gpu": "Snapshot: single H100 PCIe USD3.79/hour at Lambda; illustrative 10 hours = USD37.90 before tax/other costs. No verified price delta.",
+    "talent": "Figure US advertised base range USD150k–350k/year; not India compensation, not a transaction or verified change.",
+    "prototype": "Jetson kits and volume modules have different intended uses. No verified landed Indian component quotations. Preserve journey.json concept-stage bands."
+  },
+  "roadmap_updates": [
+    "No changes to journey.json: no strong evidence warrants a new phase or cost band.",
+    "Recommended evaluation only: cluttered-cabin manipulation benchmark with collision, completion, latency and human-intervention metrics.",
+    "Keep explicit operating limits and human fallback in the existing autonomy/teleoperation plan."
+  ],
+  "sources": [
+    {
+      "title": "Cairn paper",
+      "url": "https://arxiv.org/html/2611.34914v1",
+      "kind": "research",
+      "ok": true,
+      "published_at": "2026-11-25",
+      "checked_at": "2026-11-30",
+      "effective_date": "See signal; unspecified for undated pages"
+    },
+    {
+      "title": "Waymo severe weather service update",
+      "url": "https://waymo.com/blog/shorts/sfbasevereweather/",
+      "kind": "autonomy",
+      "ok": true,
+      "published_at": "2026-11-22",
+      "checked_at": "2026-11-30",
+      "effective_date": "See signal; unspecified for undated pages"
+    },
+    {
+      "title": "NHTSA 26E086 manufacturer recall report",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E086-1357.pdf",
+      "kind": "safety",
+      "ok": true,
+      "published_at": "2026-11-19",
+      "checked_at": "2026-11-30",
+      "effective_date": "See signal; unspecified for undated pages"
+    },
+    {
+      "title": "NHTSA 26E087 acknowledgement",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCAK-26E087-9613.pdf",
+      "kind": "safety",
+      "ok": true,
+      "published_at": "2026-11-23",
+      "checked_at": "2026-11-30",
+      "effective_date": "See signal; unspecified for undated pages"
+    },
+    {
+      "title": "coprod pre-seed announcement",
+      "url": "https://coprod.co/blog/pre-seed-round",
+      "kind": "funding-manufacturing",
+      "ok": true,
+      "published_at": "2026-11-23",
+      "checked_at": "2026-11-30",
+      "effective_date": "See signal; unspecified for undated pages"
+    },
+    {
+      "title": "Lambda instances",
+      "url": "https://lambda.com/instances",
+      "kind": "gpu-cost",
+      "ok": true,
+      "published_at": null,
+      "checked_at": "2026-11-30",
+      "effective_date": "See signal; unspecified for undated pages"
+    },
+    {
+      "title": "NVIDIA Jetson FAQ",
+      "url": "https://developer.nvidia.com/embedded/faq",
+      "kind": "edge-cost",
+      "ok": true,
+      "published_at": null,
+      "checked_at": "2026-11-30",
+      "effective_date": "See signal; unspecified for undated pages"
+    },
+    {
+      "title": "Figure whole-body-control role",
+      "url": "https://job-boards.greenhouse.io/figureai/jobs/4671442006",
+      "kind": "talent-cost",
+      "ok": true,
+      "published_at": null,
+      "checked_at": "2026-11-30",
+      "effective_date": "See signal; unspecified for undated pages"
+    }
+  ],
+  "model": "source-linked-agent-review",
+  "coverage": {
+    "last_success_at": "2026-11-19T09:19:39.885301+00:00",
+    "through": "2026-11-30T08:59:59.860961+00:00",
+    "repository_baseline": "2026-11-29T15:48:17Z",
+    "prior_review": "PR41 remains open and was not merged or replayed. Latest main scan dated 29 November is deterministic, not a completed substantive review.",
+    "limitations": [
+      "Research findings and vendor claims are not independently reproduced.",
+      "Unitree Guardian V3 teleoperation announcement was found via distributor coverage; official YouTube retrieval throttled and X returned403. Performance claims excluded from verified signals.",
+      "NVIDIA Cosmos tutorial is dated18 November despite later search/forum dates; excluded as new-period news.",
+      "No material verified India salary change, landed hardware quote or new applicable Indian safety rule established; this is not exhaustive regulatory diligence.",
+      "No new independently audited production-volume evidence found. coprod production/certification plans remain forward-looking.",
+      "An existing automated collector may overwrite latest.json; the dated history file preserves this review."
+    ]
+  }
+}
