@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-29T15:48:17Z",
-  "mode": "weekly",
+  "generated_at": "2026-12-02T03:32:49Z",
+  "mode": "monthly",
   "summary": "Automated source scan completed without an LLM synthesis layer; headlines are source-derived and implications are conservative program heuristics.",
   "signals": [
     {
       "category": "PHYSICAL AI",
-      "headline": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
+      "headline": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
       "impact": "Re-test which cabin manipulation tasks can move from teleoperation to autonomous execution."
     },
     {
       "category": "RESEARCH",
-      "headline": "Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs",
+      "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "impact": "Track advances that improve robot planning, manipulation and evaluation rather than benchmark novelty alone."
     },
     {
@@ -38,7 +38,8 @@
       "title": "arXiv embodied AI",
       "url": "https://export.arxiv.org/api/query?search_query=all:%22embodied%20AI%22%20OR%20all:%22humanoid%20robot%22%20OR%20all:%22vision-language-action%22&sortBy=submittedDate&sortOrder=descending&max_results=20",
       "kind": "research",
-      "ok": true
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "title": "NVIDIA robotics",
