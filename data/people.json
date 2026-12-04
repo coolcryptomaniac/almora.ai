@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-04T09:08:05.920547+00:00",
+  "updatedAt": "2026-12-04T13:41:19.105586+00:00",
   "method": "Strict Almora atlas: public figures require an explicit Almora/Almora-district connection in source text/category or a manually documented deep connection through substantial work, education, representation, institution-building or cultural contribution. Regional Kumaon-only association is not enough.",
-  "count": 32,
+  "count": 33,
   "people": [
     {
       "id": "ajay-tamta",
@@ -355,7 +355,7 @@
     {
       "id": "Q16832074",
       "name": "Gungun Uprari",
-      "description": "Gungun Uprari (born 9 December 1980) is an Indian actress who appears in Hindi TV shows. Gungun Uprari is known for her roles in serials like Bandhan Saat Janamon Ka, Rakt Sambandh, Haar Jeet,Buddha and Jo Biwi Se Kare Pyaar.",
+      "description": "Gungun Uprari is an Indian actress who appears in Hindi TV shows. Gungun Uprari is known for her roles in serials like Bandhan Saat Janamon Ka, Rakt Sambandh, Haar Jeet,Buddha and Jo Biwi Se Kare Pyaar.",
       "connection": "Explicit Almora / Almora district connection in public source",
       "occupation": "Culture",
       "categories": [
@@ -469,6 +469,22 @@
       ],
       "image": "",
       "url": "https://en.wikipedia.org/wiki/Kailash_Sharma",
+      "source": "Wikipedia / Wikimedia + Wikidata human validation",
+      "featured": false,
+      "verification": "Wikidata human + explicit Almora connection"
+    },
+    {
+      "id": "Q22096006",
+      "name": "Lalit Pande",
+      "description": "Lalit Pande is an Indian social worker, environmentalist and the founder of Uttarakhand Seva Nidhi Environmental Education Centre, a non governmental organization promoting environmental education in the hilly areas of the Indian state of Uttarakhand. Under the aegis of the organization, Pande is known to have introduced community educational programmes focused on environment and development and supported over 200 community based organizations in the state. The Government of India awarded him the fourth highest civilian honour of the Padma Shri, in 2007,",
+      "connection": "Explicit Almora / Almora district connection in public source",
+      "occupation": "Business & social impact",
+      "categories": [
+        "public",
+        "innovation"
+      ],
+      "image": "",
+      "url": "https://en.wikipedia.org/wiki/Lalit_Pande",
       "source": "Wikipedia / Wikimedia + Wikidata human validation",
       "featured": false,
       "verification": "Wikidata human + explicit Almora connection"
