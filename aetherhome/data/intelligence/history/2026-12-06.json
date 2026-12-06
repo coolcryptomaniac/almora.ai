@@ -1,0 +1,197 @@
+{
+  "generated_at": "2026-12-06T08:48:17.374Z",
+  "mode": "weekly",
+  "summary": "30 November–6 December review: fault-aware embodied benchmarks, risk-sensitive teleoperation and a commercial driverless cabin launch support bounded simulation and UX work. A virtual Physical AI Fellowship opens a potential technical-support route. No evidence justifies advancing the roadmap or revising program cost bands.",
+  "signals": [
+    {
+      "category": "EMBODIED AI",
+      "headline": "Test faults as well as ideal task completion",
+      "impact": "Evidence: The 2 December EmbodiVerse preprint introduces 1,000 simulated tasks across 143 embodiments, including sensor/actuator faults and missing configuration information. Authors identify remaining precise-contact and stabilization challenges. Inference: Add fault injection and explicit safe-stop/human-handoff criteria to cabin manipulation benchmarks. Simulation coverage is not proof of home or passenger safety.",
+      "source_urls": [
+        "https://arxiv.org/abs/2612.04362"
+      ],
+      "event_date": "2026-12-02"
+    },
+    {
+      "category": "TELEOPERATION",
+      "headline": "Model delay without hiding operator intent",
+      "impact": "Evidence: The 3 December RS-ToM preprint studies confidence-gated shared control under bidirectional network delay. Its 14-person TurtleBot 4 study reports better operator alignment and perceived trust than a risk-neutral partner without degraded task performance. These are author-reported research results, not humanoid validation. Inference: Evaluate delayed video/commands and human override in simulation; do not use prediction to bypass stop commands.",
+      "source_urls": [
+        "https://arxiv.org/abs/2612.06236"
+      ],
+      "event_date": "2026-12-03"
+    },
+    {
+      "category": "AUTONOMY / CABIN UX",
+      "headline": "Motional launches driverless Uber service with passenger choice",
+      "impact": "Evidence: Motional announced commercial driverless IONIQ 5 rides in active Las Vegas service areas on 2 December. Riders can accept or switch to a non-AV ride; cabin screens support ride start and climate controls. Inference: Prototype explicit passenger consent, ride-state visibility and understandable cabin controls separately from the driving stack. This launch does not establish India readiness or universal coverage.",
+      "source_urls": [
+        "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
+      ],
+      "event_date": "2026-12-02"
+    },
+    {
+      "category": "COMPUTE",
+      "headline": "New cloud availability is not a cheaper experiment",
+      "impact": "Evidence: NVIDIA announced EC2 P7 Vera Rubin availability on 1 December. Its performance comparisons are vendor claims; no applicable experiment quote was verified. Runpod's page is updated 3 December and displays H100 PCIe USD2.89/hour, but rendered cloud-tier selection is ambiguous. Inference: Obtain a region/tier-specific quote and measure cost per completed task before switching. No verified like-for-like price reduction.",
+      "source_urls": [
+        "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+        "https://www.runpod.io/pricing"
+      ],
+      "event_date": "2026-12-01 availability; 2026-12-03 pricing-page update; price effective date unspecified"
+    },
+    {
+      "category": "TECHNICAL SUPPORT",
+      "headline": "Screen fit for the virtual Physical AI Fellowship",
+      "impact": "Evidence: A 30 November announcement opens global applications through 29 January 2027 for a virtual 5 April–8 June 2027 cohort. Selected fellows are eligible for up to USD200,000 in AWS credits and technical mentoring; credits are neither guaranteed nor cash. Inference: First assess whether AETHERHOME has a concrete robotics engineering project and meets full terms. No application submitted or acceptance inferred.",
+      "source_urls": [
+        "https://press.aboutamazon.com/aws/2026/11/massrobotics-opens-applications-for-spring-2027-physical-ai-fellowship-with-aws-and-nvidia"
+      ],
+      "event_date": "2026-11-30; deadline 2027-01-29; program 2027-04-05 to 2027-06-08"
+    },
+    {
+      "category": "FUNDING / DEPLOYMENT",
+      "headline": "Remote operation can be part of the delivered service",
+      "impact": "Evidence: TerraFirma's 1 December company release announces USD290M Series B led by Felicis at USD2.9B valuation. It reports 80 machines and pilots supervising three to four machines with direct takeover when needed. Fleet and operating ratios are company claims; revenue expectations are not audited results. Inference: Evaluate service outcomes and human operating costs together, rather than assuming autonomy removes labour. Construction is an adjacent comparison, not an AETHERHOME valuation benchmark.",
+      "source_urls": [
+        "https://www.businesswire.com/news/home/20261201217174/en/"
+      ],
+      "event_date": "2026-12-01"
+    },
+    {
+      "category": "SAFETY / REGULATION",
+      "headline": "US rulemaking remains distinct from approval",
+      "impact": "Evidence: NHTSA's 1 December prepared remarks describe a new public AV permission-letter page, six proposed FMVSS amendments and an ADS performance standard under development. They do not announce final adoption of those amendments. Inference: Track actual permissions, operating conditions and final rules; do not infer approval from a workshop or apply US policy to India.",
+      "source_urls": [
+        "https://www.nhtsa.gov/speeches-presentations/ads-workshop"
+      ],
+      "event_date": "2026-12-01"
+    }
+  ],
+  "cost_watch": {
+    "gpu": "Current snapshots only: Runpod displays H100 PCIe USD2.89/hour (tier selection unclear in text); Lambda exposes per-GPU pricing across instance sizes. No comparable dated price delta or all-in India quote established. Confirm GPU count, tier, region, storage and taxes before budgeting; no compute purchased.",
+    "talent": "Figure still advertises USD150k–350k annual US base salary for its San Jose whole-body-control role, matching the previous review. Not India compensation or realised pay; posting/effective date unspecified.",
+    "prototype": "NVIDIA still distinguishes development kits from production modules. No verified landed-India bill of materials, new component cost delta or audited manufacturing yield established; keep concept-stage cost bands."
+  },
+  "roadmap_updates": [
+    "journey.json unchanged: insufficient evidence to change phases or cost bands.",
+    "Recommended next experiment only: simulate one cabin retrieval task with delayed commands, sensor loss and human override; measure completion, collisions, stop compliance and intervention frequency.",
+    "Assess fellowship fit before any application; preserve capital and avoid cloud commitments."
+  ],
+  "sources": [
+    {
+      "title": "EmbodiVerse preprint",
+      "url": "https://arxiv.org/abs/2612.04362",
+      "kind": "research",
+      "ok": true,
+      "published_at": "2026-12-02",
+      "checked_at": "2026-12-06",
+      "effective_date": "Unspecified unless stated in signal"
+    },
+    {
+      "title": "Risk-sensitive teleoperation preprint",
+      "url": "https://arxiv.org/abs/2612.06236",
+      "kind": "research",
+      "ok": true,
+      "published_at": "2026-12-03",
+      "checked_at": "2026-12-06",
+      "effective_date": "Unspecified unless stated in signal"
+    },
+    {
+      "title": "Motional driverless launch",
+      "url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas",
+      "kind": "autonomy",
+      "ok": true,
+      "published_at": "2026-12-02",
+      "checked_at": "2026-12-06",
+      "effective_date": "Unspecified unless stated in signal"
+    },
+    {
+      "title": "NVIDIA AWS Vera Rubin availability",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "kind": "compute",
+      "ok": true,
+      "published_at": "2026-12-01",
+      "checked_at": "2026-12-06",
+      "effective_date": "Unspecified unless stated in signal"
+    },
+    {
+      "title": "Physical AI Fellowship announcement",
+      "url": "https://press.aboutamazon.com/aws/2026/11/massrobotics-opens-applications-for-spring-2027-physical-ai-fellowship-with-aws-and-nvidia",
+      "kind": "opportunity",
+      "ok": true,
+      "published_at": "2026-11-30",
+      "checked_at": "2026-12-06",
+      "effective_date": "Unspecified unless stated in signal"
+    },
+    {
+      "title": "TerraFirma company funding release",
+      "url": "https://www.businesswire.com/news/home/20261201217174/en/",
+      "kind": "funding",
+      "ok": true,
+      "published_at": "2026-12-01",
+      "checked_at": "2026-12-06",
+      "effective_date": "Unspecified unless stated in signal"
+    },
+    {
+      "title": "NHTSA ADS workshop prepared remarks",
+      "url": "https://www.nhtsa.gov/speeches-presentations/ads-workshop",
+      "kind": "safety",
+      "ok": true,
+      "published_at": "2026-12-01",
+      "checked_at": "2026-12-06",
+      "effective_date": "Unspecified unless stated in signal"
+    },
+    {
+      "title": "Runpod GPU pricing",
+      "url": "https://www.runpod.io/pricing",
+      "kind": "gpu-cost",
+      "ok": true,
+      "published_at": "2026-12-03",
+      "checked_at": "2026-12-06",
+      "effective_date": "Unspecified unless stated in signal"
+    },
+    {
+      "title": "Lambda instance pricing",
+      "url": "https://lambda.com/instances",
+      "kind": "gpu-cost",
+      "ok": true,
+      "published_at": null,
+      "checked_at": "2026-12-06",
+      "effective_date": "Unspecified unless stated in signal"
+    },
+    {
+      "title": "NVIDIA Jetson FAQ",
+      "url": "https://developer.nvidia.com/embedded/faq",
+      "kind": "edge-cost",
+      "ok": true,
+      "published_at": null,
+      "checked_at": "2026-12-06",
+      "effective_date": "Unspecified unless stated in signal"
+    },
+    {
+      "title": "Figure whole-body-control role",
+      "url": "https://job-boards.greenhouse.io/figureai/jobs/4671442006",
+      "kind": "talent-cost",
+      "ok": true,
+      "published_at": null,
+      "checked_at": "2026-12-06",
+      "effective_date": "Unspecified unless stated in signal"
+    }
+  ],
+  "model": "source-linked-agent-review",
+  "coverage": {
+    "last_success_at": "2026-11-30T09:01:32.513303+00:00",
+    "through": "2026-12-06T08:48:17.375Z",
+    "repository_baseline": "main ef918e8ce35981ea031a2022df0ddc53e234cc69; latest.json generated 2026-12-02",
+    "limitations": [
+      "30 November fellowship publication has no intraday time; included as newly found boundary-day material absent from the previous review.",
+      "Research and vendor reports are not independently replicated or audited.",
+      "No verified new applicable Indian safety rule found in targeted search; not exhaustive regulatory diligence.",
+      "No material verified change to specialist salary or landed hardware costs. No new audited manufacturing-volume evidence.",
+      "NHTSA initial guessed page was inaccessible; recovered actual official ADS Workshop source via search. No conclusion relies on the failed retrieval.",
+      "PR43 remains open and unmerged; this review starts from current main, not its older latest.json. Preserve older dated history when integrating reviews.",
+      "Existing automated collector may overwrite latest.json; dated history preserves this review."
+    ]
+  }
+}
