@@ -1,0 +1,166 @@
+{
+  "generated_at": "2026-12-12T08:45:27.604Z",
+  "mode": "weekly",
+  "summary": "New manipulation and industrial robot announcements strengthen the case for modular integration and measured task trials. Supervised driving and planned driverless launches remain distinct. No sufficient evidence to revise journey.json phases or cost bands.",
+  "signals": [
+    {
+      "category": "MANIPULATION",
+      "headline": "RM-1: distinguish one-demonstration demos from production reliability",
+      "evidence": "Reflection's December 2026 release describes learning from one demonstration and claims over 99% task success. Its detailed text says production deployments still post-train for each new task; the precise publication day is not stated.",
+      "impact": "Inference: evaluate narrow cabin tasks with held-out objects, recovery and human-intervention rates before assuming transferable reliability. Public claims do not establish in-cabin readiness.",
+      "source_urls": [
+        "https://reflectionrobotics.co/blog/rm-1"
+      ],
+      "published_at": "2026-12 (day unspecified)",
+      "effective_date": "Availability and commercial terms unspecified"
+    },
+    {
+      "category": "HUMANOIDS / FUNDING",
+      "headline": "Moby opens pre-orders; Panasonic confirms investment",
+      "evidence": "Noble announced next-generation Moby on 9 December and targets first commercial shipments in Q2 2027. It describes APIs at control, skill and orchestration layers. Panasonic separately confirms investment; no amount is disclosed in that release.",
+      "impact": "Inference: track API/data rights and hardware support as integration criteria. Pre-orders and announced shipment dates are not delivered capability or a cost quote.",
+      "source_urls": [
+        "https://www.noblemachines.ai/blog/noble-machines-launches-next-generation-moby",
+        "https://news.panasonic.com/global/press/en261209-2"
+      ],
+      "published_at": "2026-12-09",
+      "effective_date": "Pre-orders 2026-12-09; shipments planned Q2 2027"
+    },
+    {
+      "category": "AUTONOMY",
+      "headline": "Rivian's Point to Point remains supervised",
+      "evidence": "On 9 December Rivian announced early access starting the following week for eligible markets and vehicles, with wider rollout expected mid-2027. Driver attention remains required. D2 rideshare with Uber is planned for 2028.",
+      "impact": "Inference: keep cabin services independent of the driving stack. These announcements do not authorize unattended operation or demonstrate a platform available for AETHERHOME integration.",
+      "source_urls": [
+        "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026"
+      ],
+      "published_at": "2026-12-09",
+      "effective_date": "Early access week of 2026-12-14; wider rollout mid-2027 expected; D2 planned 2028"
+    },
+    {
+      "category": "TELEOPERATION / EDGE",
+      "headline": "Serve and T-Mobile tie connectivity to remote operations",
+      "evidence": "11 December company announcement describes a multi-year agreement starting with connectivity for 1,700 robots, plus planned work on virtual supervision and network-aware navigation. This is an announced scope, not proof all connections are already deployed.",
+      "impact": "Inference: include uplink loss, delayed commands and local safe-state behavior in teleoperation tests. US carrier coverage does not establish reliability on Indian mountain routes.",
+      "source_urls": [
+        "https://www.globenewswire.com/news-release/2026/12/11/3419877/0/en/serve-robotics-and-t-mobile-announce-strategic-partnership-to-advance-physical-ai-with-5g-advanced-connectivity.html"
+      ],
+      "published_at": "2026-12-11",
+      "effective_date": "Rollout completion unspecified"
+    },
+    {
+      "category": "HARDWARE",
+      "headline": "Micron ships qualified automotive LPDDR6 samples",
+      "evidence": "10 December release concerns qualified samples for future vehicle platforms, not a retail component price or general mass availability.",
+      "impact": "Inference: monitor memory bandwidth, power and qualification compatibility; do not reduce prototype BOM costs or select a board solely from a sampling announcement.",
+      "source_urls": [
+        "https://investors.micron.com/news/press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/default.aspx"
+      ],
+      "published_at": "2026-12-10",
+      "effective_date": "Qualified samples announced; volume availability unspecified"
+    },
+    {
+      "category": "MANUFACTURING / DEPLOYMENT",
+      "headline": "Gino 1 batch shipments are headed into operational validation",
+      "evidence": "Geekplus's 9 December issuer release says Gino 1 is shipping in batches for live warehouse validation. The release does not quantify shipped units, customer identities, uptime or intervention rates.",
+      "impact": "Inference: stronger evidence than a single stage demo, but insufficient to assume reliable unattended cabin service. Track measured deployment outcomes.",
+      "source_urls": [
+        "https://webdisclosure.com/press-release/geekplus-etr-geekplus-gino-1-humanoid-robot-ships-in-batches-less-than-five-months-after-debut-Re6iaz2mjYF"
+      ],
+      "published_at": "2026-12-09",
+      "effective_date": "Batch shipments reported; exact shipment dates unspecified"
+    }
+  ],
+  "cost_watch": {
+    "gpu": "Runpod page checked 12 December, marked updated 3 December: displayed H100 PCIe 80GB $2.89/hour and H100 SXM 80GB $4.39/hour. Current page observations, not a verified change since 6 December; deployment tier/region, storage, availability and taxes require checking before budgeting. Lambda instance page also reviewed; no verified weekly price delta established.",
+    "talent": "Figure's current San Jose Systems Integration Engineer–Actuation Systems posting advertises US base salary $150,000–$250,000/year; benefits/additional compensation may apply. Publication/effective date unspecified. This is an asking range for one US role, not an Indian compensation benchmark or accepted offer.",
+    "prototype": "No verified new component quote, robot purchase price or system-level cost evidence supports changing directional journey.json bands."
+  },
+  "roadmap_updates": [
+    "No journey.json change: current evidence does not materially revise phase sequencing or cost assumptions.",
+    "Recommended diligence only: benchmark constrained cabin manipulation, retain teleoperation fallback and test network-loss safe states; no implementation or purchase authorized by this research."
+  ],
+  "sources": [
+    {
+      "title": "Reflection RM-1",
+      "url": "https://reflectionrobotics.co/blog/rm-1",
+      "kind": "primary",
+      "ok": true,
+      "checked_at": "2026-12-12"
+    },
+    {
+      "title": "Noble Moby launch",
+      "url": "https://www.noblemachines.ai/blog/noble-machines-launches-next-generation-moby",
+      "kind": "primary",
+      "ok": true,
+      "checked_at": "2026-12-12"
+    },
+    {
+      "title": "Panasonic investment confirmation",
+      "url": "https://news.panasonic.com/global/press/en261209-2",
+      "kind": "primary",
+      "ok": true,
+      "checked_at": "2026-12-12"
+    },
+    {
+      "title": "Rivian Autonomy & AI Day",
+      "url": "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026",
+      "kind": "primary",
+      "ok": true,
+      "checked_at": "2026-12-12"
+    },
+    {
+      "title": "Serve issuer announcement",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419877/0/en/serve-robotics-and-t-mobile-announce-strategic-partnership-to-advance-physical-ai-with-5g-advanced-connectivity.html",
+      "kind": "primary",
+      "ok": true,
+      "checked_at": "2026-12-12"
+    },
+    {
+      "title": "Micron automotive LPDDR6",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/default.aspx",
+      "kind": "primary",
+      "ok": true,
+      "checked_at": "2026-12-12"
+    },
+    {
+      "title": "Geekplus issuer batch-shipment release",
+      "url": "https://webdisclosure.com/press-release/geekplus-etr-geekplus-gino-1-humanoid-robot-ships-in-batches-less-than-five-months-after-debut-Re6iaz2mjYF",
+      "kind": "primary",
+      "ok": true,
+      "checked_at": "2026-12-12"
+    },
+    {
+      "title": "Runpod GPU pricing",
+      "url": "https://www.runpod.io/pricing",
+      "kind": "current-baseline",
+      "ok": true,
+      "checked_at": "2026-12-12"
+    },
+    {
+      "title": "Figure actuation role",
+      "url": "https://job-boards.greenhouse.io/figureai/jobs/4626247006",
+      "kind": "current-baseline",
+      "ok": true,
+      "checked_at": "2026-12-12"
+    },
+    {
+      "title": "NHTSA AV exemption program",
+      "url": "https://www.nhtsa.gov/automated-vehicle-safety/exemption-program",
+      "kind": "primary",
+      "ok": true,
+      "checked_at": "2026-12-12"
+    }
+  ],
+  "model": "source-linked-editorial-synthesis",
+  "coverage": {
+    "since": "2026-12-06T08:48:55.311190+00:00",
+    "through": "2026-12-12",
+    "timezone": "Asia/Kolkata",
+    "limitations": "Targeted public-source review, not exhaustive. Undated pricing and job pages are current observations, not demonstrated weekly changes. Company performance and shipment claims are attributed, not independently audited."
+  },
+  "no_material_change": [
+    "No material safety/regulatory change within the coverage window verified in the targeted NHTSA/MoRTH search. Existing NHTSA exemption information is background, not a new permission for AETHERHOME.",
+    "No verified week-over-week GPU pricing or compensation delta; current observations retained as qualified baselines."
+  ]
+}
