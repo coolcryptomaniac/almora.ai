@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:54:45Z",
+  "generated_at": "2026-12-13T22:07:20Z",
   "mode": "weekly",
   "summary": "Automated source scan completed without an LLM synthesis layer; headlines are source-derived and implications are conservative program heuristics.",
   "signals": [
@@ -10,7 +10,7 @@
     },
     {
       "category": "RESEARCH",
-      "headline": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "headline": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
       "impact": "Track advances that improve robot planning, manipulation and evaluation rather than benchmark novelty alone."
     },
     {
