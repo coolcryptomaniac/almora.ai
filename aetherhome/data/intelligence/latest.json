@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-13T22:07:20Z",
+  "generated_at": "2026-12-20T12:46:30Z",
   "mode": "weekly",
   "summary": "Automated source scan completed without an LLM synthesis layer; headlines are source-derived and implications are conservative program heuristics.",
   "signals": [
     {
       "category": "PHYSICAL AI",
-      "headline": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "headline": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
       "impact": "Re-test which cabin manipulation tasks can move from teleoperation to autonomous execution."
     },
     {
       "category": "RESEARCH",
-      "headline": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+      "headline": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
       "impact": "Track advances that improve robot planning, manipulation and evaluation rather than benchmark novelty alone."
     },
     {
