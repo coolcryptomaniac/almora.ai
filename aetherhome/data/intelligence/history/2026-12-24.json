@@ -1,0 +1,142 @@
+{
+  "generated_at": "2026-12-24T09:11:05.089Z",
+  "mode": "weekly",
+  "summary": "Review since 2026-12-12: manipulation and simulation evidence improves; industrial financing and passenger-compliance signals deserve attention. No verified basis to change AETHERHOME phase or capital bands. Current list prices are observations, not confirmed changes.",
+  "signals": [
+    {
+      "category": "MANIPULATION / TELEOPERATION",
+      "headline": "Dec16: Physical Intelligence introduces pi1 with action-native training and longer task evaluations.",
+      "impact": "Company research, not independent field validation: its physical task horizon uses expert teleoperation time and a fitted 50% task-progress threshold, not full-task reliability. Recommendation: benchmark cabin retrieval/reset with full completion, intervention frequency, recovery time and latency before relaxing human fallback.",
+      "source_urls": [
+        "https://www.pi.website/blog/pi1"
+      ]
+    },
+    {
+      "category": "SIMULATION",
+      "headline": "Dec17: NVIDIA publishes agent-assisted Isaac Sim pick-and-place and digital-twin workflows.",
+      "impact": "Documented development examples, not proof of production autonomy or measured AETHERHOME savings. Recommendation: evaluate reusable simulation assets and contact/grasp checks for P1; retain human review.",
+      "source_urls": [
+        "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
+      ]
+    },
+    {
+      "category": "FUNDING / INDUSTRIAL DEPLOYMENT",
+      "headline": "Dec22: Mujin reports JPY26.8bn Series D extension: JPY11.2bn equity and JPY15.6bn debt.",
+      "impact": "Company announcement emphasizes factory/warehouse integration through MujinOS and consideration of leasing/monthly-use models. Inference: orchestration and financing matter alongside robot hardware. This is not AETHERHOME funding, a cost quote or evidence of cabin readiness.",
+      "source_urls": [
+        "https://www.mujin.co.jp/news/11736/"
+      ]
+    },
+    {
+      "category": "AUTONOMY EVIDENCE",
+      "headline": "Dec16: Waymo expands its safety dataset to 339 million autonomous miles through September2026 across 11 regions.",
+      "impact": "Operator-reported evidence with geographic and temporal limits. Do not transfer its reported safety advantage to a different vehicle, cabin or Indian operating domain. Recommendation: retain independent domain-specific acceptance criteria.",
+      "source_urls": [
+        "https://waymo.com/blog/shorts/dec2026safetyhub/"
+      ]
+    },
+    {
+      "category": "PASSENGER SAFETY / REGULATION",
+      "headline": "Dec22: CPUC staff propose a USD2.5m Waymo penalty for 387 alleged violations involving minors.",
+      "impact": "Proposal awaiting Commission approval, with Feb4 2027 voting agenda identified; not a final penalty. Inference: passenger eligibility, supervision and compliance records need design attention alongside driving performance. California-specific; not an Indian legal requirement.",
+      "source_urls": [
+        "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-staff-issue-proposal-penalizing-waymo-millions-for-violations"
+      ]
+    },
+    {
+      "category": "GPU ECONOMICS",
+      "headline": "Runpod page updated Dec15 lists H100 SXM USD4.39/hour and RTX Pro6000 USD2.69/hour.",
+      "impact": "Observed Dec24 public Pod prices, not reserved quotes or verified price deltas. A hypothetical 100 GPU-hours costs USD439 or USD269 for compute alone; storage, tax, availability and workload performance remain separate. Do not compare GPU-hours as equivalent completed work.",
+      "source_urls": [
+        "https://www.runpod.io/pricing"
+      ]
+    }
+  ],
+  "cost_watch": {
+    "gpu": "Runpod current Pod list prices recorded in signals. Lambda instances page also checked; no matched historical/configuration baseline establishes a price change. No compute purchased.",
+    "talent": "Figure careers confirms San Jose hiring across AI, engineering and design. No comparable dated compensation change verified; do not infer India hiring costs or salary inflation.",
+    "prototype": "No current dated component quote, landed India BOM, production acceptance result or integration cost found sufficient to revise journey.json. Edge-compute and manufacturing searches did not establish a new material cost change."
+  },
+  "roadmap_updates": [
+    "Recommendation only: keep teleoperation and explicit task-level acceptance tests in P1/P3.",
+    "Recommendation only: add passenger eligibility and operational-domain checks to future vehicle diligence; no roadmap file edit.",
+    "journey.json unchanged: retained concept-stage planning bands, with no claim of financing or vendor validation."
+  ],
+  "sources": [
+    {
+      "title": "Physical Intelligence pi1",
+      "url": "https://www.pi.website/blog/pi1",
+      "kind": "research",
+      "ok": true,
+      "published_at": "2026-12-16",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "title": "NVIDIA simulation workflows",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "kind": "physical-ai",
+      "ok": true,
+      "published_at": "2026-12-17",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "title": "Mujin Series D extension",
+      "url": "https://www.mujin.co.jp/news/11736/",
+      "kind": "funding",
+      "ok": true,
+      "published_at": "2026-12-22",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "title": "Waymo Safety Impact update",
+      "url": "https://waymo.com/blog/shorts/dec2026safetyhub/",
+      "kind": "autonomy",
+      "ok": true,
+      "published_at": "2026-12-16",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "title": "CPUC proposed Waymo enforcement",
+      "url": "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-staff-issue-proposal-penalizing-waymo-millions-for-violations",
+      "kind": "regulatory",
+      "ok": true,
+      "published_at": "2026-12-22",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "title": "Runpod pricing",
+      "url": "https://www.runpod.io/pricing",
+      "kind": "gpu-cost",
+      "ok": true,
+      "published_at": "2026-12-15",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "title": "Lambda instances",
+      "url": "https://lambda.com/instances",
+      "kind": "gpu-cost",
+      "ok": true,
+      "published_at": null,
+      "checked_at": "2026-12-24"
+    },
+    {
+      "title": "Figure careers",
+      "url": "https://www.figure.ai/careers",
+      "kind": "talent-cost",
+      "ok": true,
+      "published_at": null,
+      "checked_at": "2026-12-24"
+    }
+  ],
+  "model": "source-linked-editorial-review",
+  "coverage": {
+    "since": "2026-12-12T08:45:58.054653+00:00",
+    "through": "2026-12-24",
+    "limitations": [
+      "Public-source review is not exhaustive. No new verified compensation or hardware-cost change established.",
+      "No independent cabin deployment, India homologation readiness or purchasable pi1 integration terms established.",
+      "Existing Dec12 draft PR47 remains unmerged. Current main latest.json was a Dec20 deterministic collector output; dated history preserves this synthesis if that collector overwrites latest later."
+    ],
+    "evidence_policy": "Announcements and operator measurements are attributed; implications and recommendations are explicitly labelled. No procurement, outreach, merge or deployment."
+  }
+}
