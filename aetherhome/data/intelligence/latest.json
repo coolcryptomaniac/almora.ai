@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:46:30Z",
+  "generated_at": "2026-12-27T13:51:40Z",
   "mode": "weekly",
   "summary": "Automated source scan completed without an LLM synthesis layer; headlines are source-derived and implications are conservative program heuristics.",
   "signals": [
@@ -10,7 +10,7 @@
     },
     {
       "category": "RESEARCH",
-      "headline": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
+      "headline": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
       "impact": "Track advances that improve robot planning, manipulation and evaluation rather than benchmark novelty alone."
     },
     {
