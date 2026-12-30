@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-30T08:34:43.592Z",
+  "mode": "weekly",
+  "summary": "Review since December24: RobbyAnt reports RMB6bn Series A; tracked Runpod prices are unchanged. No verified new cabin-readiness, deployment, compensation or component-cost evidence warrants revising AETHERHOME's roadmap or capital bands.",
+  "signals": [
+    {
+      "category": "FUNDING / EMBODIED AI",
+      "headline": "December29: RobbyAnt reports RMB6 billion Series A.",
+      "impact": "Reuters reports the Ant-founded company announced funding from more than20 investors for embodied foundation models and commercialization. Company-attributed financing, not independently established deployment economics. Inference: evaluate integration and task-specific differentiation before competing on foundation-model scale. Use RMB: published USD conversions differ. Undisclosed valuation and investor identities are not treated as company-confirmed facts.",
+      "source_urls": [
+        "https://www.asiaone.com/money/ant-group-founded-ai-firm-robbyant-raises-116-billion-funding-round"
+      ]
+    },
+    {
+      "category": "GPU ECONOMICS",
+      "headline": "December30 check: Runpod H100 SXM USD4.39/hour and RTX Pro6000 USD2.69/hour match the December24 observations.",
+      "impact": "Current public list prices, not quotes or availability guarantees; no price change detected for these two tracked configurations. Modal lists H100 SXM5 USD0.001192/second, equivalent to USD4.2912/hour for GPU time alone. Different service/billing configurations are not an apples-to-apples savings estimate. Recommendation: compare cost per completed benchmark including CPU, memory, storage and latency.",
+      "source_urls": [
+        "https://www.runpod.io/pricing",
+        "https://modal.com/pricing"
+      ]
+    },
+    {
+      "category": "MANIPULATION / TELEOPERATION / DEPLOYMENT",
+      "headline": "No material new in-window technical or manufacturing milestone verified in this review.",
+      "impact": "Search results included older research and year-end recaps; publication recency alone does not establish a new operational deployment. No new independently validated cabin-task completion rate, intervention rate, commercial unit cost or production acceptance evidence established. Recommendation: retain measured task gates and human fallback; do not convert fundraising into readiness.",
+      "source_urls": []
+    },
+    {
+      "category": "AUTONOMY / SAFETY",
+      "headline": "No material new vehicle-integration or safety-rule change verified since December24.",
+      "impact": "NHTSA's general safety guidance was checked as background, not a dated new rule or an Indian approval. Older Waymo year-end/compute announcements were excluded from this window. Recommendation: retain vehicle-platform and operating-domain diligence; no inference of Indian road permission.",
+      "source_urls": [
+        "https://www.nhtsa.gov/vehicle-safety/automated-vehicle-safety"
+      ]
+    }
+  ],
+  "cost_watch": {
+    "gpu": "Two tracked Runpod list prices match Dec24. Modal rate is an observation on Dec30; publication/effective dates unspecified. No matched prior Modal baseline establishes a change. No compute purchased.",
+    "talent": "Figure careers page checked, but no comparable dated salary or compensation change verified. Hiring pages do not establish salary inflation or India recruiting costs.",
+    "prototype": "NVIDIA Jetson product page checked; extracted page did not expose a verifiable price. No new landed India BOM, actuator quote, volume manufacturing price or integration cost verified. Do not revise prototype bands."
+  },
+  "roadmap_updates": [
+    "journey.json unchanged: no evidence materially revises phase or cost assumptions.",
+    "Recommendation: retain task-specific cabin evaluation and teleoperation fallback.",
+    "Recommendation: use actual workload cost and dated vendor quotes before revising compute or hardware budgets."
+  ],
+  "sources": [
+    {
+      "title": "RobbyAnt funding — Reuters syndicated by AsiaOne",
+      "url": "https://www.asiaone.com/money/ant-group-founded-ai-firm-robbyant-raises-116-billion-funding-round",
+      "kind": "funding",
+      "ok": true,
+      "published_at": "2026-12-29",
+      "checked_at": "2026-12-30"
+    },
+    {
+      "title": "Runpod GPU pricing",
+      "url": "https://www.runpod.io/pricing",
+      "kind": "gpu-cost",
+      "ok": true,
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "title": "Modal pricing",
+      "url": "https://modal.com/pricing",
+      "kind": "gpu-cost",
+      "ok": true,
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "title": "NVIDIA Jetson Orin Nano Super",
+      "url": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/",
+      "kind": "edge-ai",
+      "ok": true,
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "title": "Figure careers",
+      "url": "https://www.figure.ai/careers",
+      "kind": "talent-cost",
+      "ok": true,
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    },
+    {
+      "title": "NHTSA automated vehicle safety",
+      "url": "https://www.nhtsa.gov/vehicle-safety/automated-vehicle-safety",
+      "kind": "regulatory",
+      "ok": true,
+      "published_at": null,
+      "checked_at": "2026-12-30"
+    }
+  ],
+  "model": "source-linked-editorial-review",
+  "coverage": {
+    "since": "2026-12-24T09:11:41.266021+00:00",
+    "through": "2026-12-30",
+    "limitations": [
+      "Public review is not exhaustive; no new verified compensation, component-cost or cabin-readiness change established.",
+      "Direct Reuters page open failed; Reuters report accessed through its AsiaOne republication. Funding is company-attributed; no first-party financing statement retrieved.",
+      "No new India-specific homologation or robotics safety change verified; US guidance is background only.",
+      "PR48 remains open and unmerged with a reported merge conflict. This separate dated update preserves it. Main's scheduled collector may overwrite latest.json after a future merge; dated history retains this review."
+    ],
+    "evidence_policy": "Facts, company claims, observations and recommendations are distinguished. No spending, outreach, merge or deployment."
+  }
+}
