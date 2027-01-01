@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T13:51:40Z",
-  "mode": "weekly",
+  "generated_at": "2027-01-01T15:22:53Z",
+  "mode": "monthly",
   "summary": "Automated source scan completed without an LLM synthesis layer; headlines are source-derived and implications are conservative program heuristics.",
   "signals": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "category": "RESEARCH",
-      "headline": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "headline": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
       "impact": "Track advances that improve robot planning, manipulation and evaluation rather than benchmark novelty alone."
     },
     {
